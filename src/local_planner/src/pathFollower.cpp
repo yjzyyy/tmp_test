@@ -91,6 +91,8 @@ bool pathInit = false;
 bool navFwd = true;
 double switchTime = 0;
 
+int test_for_git = 0;
+
 nav_msgs::Path path;
 
 void odomHandler(const nav_msgs::Odometry::ConstPtr& odomIn)
